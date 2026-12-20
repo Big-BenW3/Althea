@@ -1,0 +1,26 @@
+# Dependencies and generated output
+**/node_modules/
+**/dist/
+**/target/
+**/.anchor/
+**/test-ledger/
+*.log
+
+# Local secrets; checked-in examples remain visible
+**/.env
+**/.env.*
+!**/.env.example
+**/id.json
+**/*-keypair.json
+*.pem
+*.key
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# pnpm is canonical; preserve original npm locks locally for migration reference
+**/package-lock.json
+
+# Local pnpm package cache
+**/.pnpm-store/

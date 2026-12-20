@@ -1,0 +1,5 @@
+node_modules
+dist
+
+# Public development proof artifacts are versioned for reproducible tests.
+# Local secrets and build/cache directories remain excluded by the root rules.
