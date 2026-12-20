@@ -1,0 +1,24 @@
+{
+  "name": "althea-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Althea identity protocol: issuer backend, zero-knowledge circuit, Solana program, and client SDK.",
+  "scripts": {
+    "dev": "pnpm --filter althea-backend dev",
+    "build": "pnpm --workspace-concurrency=1 -r --if-present run build",
+    "typecheck": "pnpm --workspace-concurrency=1 -r --if-present run typecheck",
+    "test": "pnpm --workspace-concurrency=1 -r --if-present run test",
+    "build:backend": "pnpm --filter althea-backend build",
+    "build:sdk": "pnpm --filter @althea/sdk build",
+    "test:backend": "pnpm --filter althea-backend test",
+    "test:circuit": "pnpm --filter althea-circuit test",
+    "test:sdk": "pnpm --filter @althea/sdk test",
+    "circuit:compile": "pnpm --filter althea-circuit compile",
+    "circuit:setup": "pnpm --filter althea-circuit setup",
+    "circuit:export": "pnpm --filter althea-circuit export"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.33.0"
+}
