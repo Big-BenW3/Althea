@@ -1,0 +1,19 @@
+{
+  "name": "althea-circuit",
+  "version": "1.0.0",
+  "description": "Althea zero-knowledge identity circuit (Circom, Groth16).",
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "setup": "./scripts/setup.sh",
+    "test": "node --test test/*.test.mjs",
+    "export": "./scripts/export.sh"
+  },
+  "devDependencies": {
+    "circom2": "^0.2.23",
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.7.6"
+  },
+  "private": true,
+  "type": "module"
+}
