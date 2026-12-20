@@ -1,0 +1,16 @@
+[toolchain]
+anchor_version = "1.2.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+althea = "3db7CQ7EgBdoRmUjsVxW8wecsiBahEqPJES3ygyvzeUa"
+
+[programs.devnet]
+althea = "3db7CQ7EgBdoRmUjsVxW8wecsiBahEqPJES3ygyvzeUa"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
