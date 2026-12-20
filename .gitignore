@@ -24,3 +24,6 @@ Thumbs.db
 
 # Local pnpm package cache
 **/.pnpm-store/
+
+# Local release and deployment handoff
+/FINAL.md
