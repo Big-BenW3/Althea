@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "..",
+    "types": ["node"]
+  },
+  "include": [
+    "src/**/*.ts",
+    "test/**/*.ts",
+    "scripts/**/*.ts",
+    // The harness uses the backend's issuer, which needs the backend's own
+    // declaration for circomlibjs.
+    "../backend/src/circomlibjs.d.ts"
+  ]
+}

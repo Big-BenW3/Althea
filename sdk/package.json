@@ -1,0 +1,44 @@
+{
+  "name": "@althea/sdk",
+  "version": "0.1.0",
+  "description": "Zero-knowledge identity verification on Solana: prove you are a verified Nigerian adult without revealing who you are.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./node": {
+      "types": "./dist/node.d.ts",
+      "default": "./dist/node.js"
+    }
+  },
+  "files": [
+    "dist",
+    "artifacts"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "tsx --test --test-concurrency=1 test/*.test.ts",
+    "setup:devnet": "tsx scripts/setup-deployment.ts",
+    "test:dojah-sandbox": "node --env-file=../backend/.env --import tsx scripts/test-dojah-sandbox.ts"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.99.0",
+    "snarkjs": "^0.7.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "circomlibjs": "^0.1.7",
+    "litesvm": "^1.6.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
